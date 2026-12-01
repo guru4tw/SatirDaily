@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-30",
-  "total": 73,
-  "ok": 73,
+  "checked_at": "2026-12-01",
+  "total": 75,
+  "ok": 75,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -385,6 +385,15 @@
       "note": ""
     },
     {
+      "id": "satir_org-622xian-shang",
+      "title": "【薩提爾輕時光公益直播講座】薩提爾成長模式與家庭生活",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/622xian-shang",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "shiuhli-1170",
       "title": "薩提爾模式教師自我關愛工作坊（新北場）",
       "source": "shiuhli",
@@ -443,6 +452,15 @@
       "title": "薩提爾深度學習之旅—從滋養自己到陪伴他人(新竹場-第二屆)",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/620zhu",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-591bei",
+      "title": "2027「心澄之旅」 - 薩提爾模式進階個人成長工作坊",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/591bei",
       "status": "ok",
       "http": 200,
       "note": ""
