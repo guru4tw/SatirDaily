@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-17",
-  "total": 73,
-  "ok": 73,
+  "checked_at": "2026-12-18",
+  "total": 74,
+  "ok": 74,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -533,6 +533,15 @@
       "title": "親密關係進階 - 開創愛與自由的親密",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/606zhong",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-630xian-shang",
+      "title": "【薩提爾輕時光公益直播講座】致~熟齡、愛自己、自由的你！",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/630xian-shang",
       "status": "ok",
       "http": 200,
       "note": ""
