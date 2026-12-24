@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23",
-  "total": 74,
-  "ok": 74,
+  "checked_at": "2026-12-24",
+  "total": 75,
+  "ok": 75,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -524,6 +524,15 @@
       "title": "「媽咪充電站」--薩提爾模式自我關照與復能團體--(假日班)",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/595bei-tui",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-628zhu",
+      "title": "愛與連結——關係工作坊",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/628zhu",
       "status": "ok",
       "http": 200,
       "note": ""
