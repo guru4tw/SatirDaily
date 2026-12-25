@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24",
-  "total": 75,
-  "ok": 75,
+  "checked_at": "2026-12-25",
+  "total": 76,
+  "ok": 76,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -398,6 +398,15 @@
       "title": "薩提爾模式教師自我關愛工作坊（台中場）",
       "source": "shiuhli",
       "url": "https://www.shiuhli.org.tw/course/TP/1172",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1134",
+      "title": "薩提爾之友進階課程—深化學習工作坊",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1134",
       "status": "ok",
       "http": 200,
       "note": ""
