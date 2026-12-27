@@ -1,38 +1,11 @@
 {
-  "checked_at": "2026-12-26",
-  "total": 76,
-  "ok": 76,
+  "checked_at": "2026-12-27",
+  "total": 74,
+  "ok": 74,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
   "results": [
-    {
-      "id": "comflow-satir_intermediate",
-      "title": "家庭心工廠‧薩提爾進階工作坊",
-      "source": "comflow",
-      "url": "https://comflow.tw/satir_intermediate/",
-      "status": "ok",
-      "http": 200,
-      "note": ""
-    },
-    {
-      "id": "comflow-satir_advanced",
-      "title": "生命心燈塔‧薩提爾高階工作坊",
-      "source": "comflow",
-      "url": "https://comflow.tw/satir_advanced/",
-      "status": "ok",
-      "http": 200,
-      "note": ""
-    },
-    {
-      "id": "comflow-satir_basic",
-      "title": "美好心關係‧薩提爾初階工作坊",
-      "source": "comflow",
-      "url": "https://comflow.tw/satir_basic/",
-      "status": "ok",
-      "http": 200,
-      "note": ""
-    },
     {
       "id": "omia-1800",
       "title": "薩提爾的對話練習補充課程：好奇與情緒關係",
@@ -686,6 +659,15 @@
       "title": "「溫柔安放自己」~薩提爾模式陪伴情緒",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/604bei-tui",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1205",
+      "title": "薩提爾教練-ACC認證模組（Level 1）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1205",
       "status": "ok",
       "http": 200,
       "note": ""
