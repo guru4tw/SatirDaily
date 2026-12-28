@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-27",
-  "total": 74,
-  "ok": 74,
+  "checked_at": "2026-12-28",
+  "total": 73,
+  "ok": 73,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -272,15 +272,6 @@
       "title": "薩提爾教練模式工作坊（冬季班）",
       "source": "shiuhli",
       "url": "https://www.shiuhli.org.tw/course/TP/1049",
-      "status": "ok",
-      "http": 200,
-      "note": ""
-    },
-    {
-      "id": "shiuhli-1078",
-      "title": "家庭溯源與自我追尋－家庭重塑工作坊（冬季班）",
-      "source": "shiuhli",
-      "url": "https://www.shiuhli.org.tw/course/TP/1078",
       "status": "ok",
       "http": 200,
       "note": ""
