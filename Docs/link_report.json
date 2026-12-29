@@ -1,11 +1,38 @@
 {
-  "checked_at": "2026-12-28",
-  "total": 73,
-  "ok": 73,
+  "checked_at": "2026-12-29",
+  "total": 80,
+  "ok": 80,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
   "results": [
+    {
+      "id": "comflow-satir_intermediate",
+      "title": "家庭心工廠‧薩提爾進階工作坊",
+      "source": "comflow",
+      "url": "https://comflow.tw/satir_intermediate/",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "comflow-satir_advanced",
+      "title": "生命心燈塔‧薩提爾高階工作坊",
+      "source": "comflow",
+      "url": "https://comflow.tw/satir_advanced/",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "comflow-satir_basic",
+      "title": "美好心關係‧薩提爾初階工作坊",
+      "source": "comflow",
+      "url": "https://comflow.tw/satir_basic/",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
     {
       "id": "omia-1800",
       "title": "薩提爾的對話練習補充課程：好奇與情緒關係",
@@ -493,6 +520,24 @@
       "note": ""
     },
     {
+      "id": "satir_org-626-627bei",
+      "title": "維吉尼亞.薩提爾經典著作一《新家庭如何塑造人》線上導讀 +實體演練二堂合報專區",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/626-627bei",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-626xian-shang",
+      "title": "維吉尼亞.薩提爾經典著作一《新家庭如何塑造人》part1：六堂線上導讀課程",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/626xian-shang",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-595bei-tui",
       "title": "「媽咪充電站」--薩提爾模式自我關照與復能團體--(假日班)",
       "source": "satir_org",
@@ -542,6 +587,15 @@
       "title": "薩提爾成長模式「滋養自己，陪伴他人」~第三屆自我陪伴訓練課程",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/592zhong",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-624bei",
+      "title": "【在愛中看見彼此~薩提爾模式父母工作坊】看見自己，理解孩子，讓彼此的心更靠近",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/624bei",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -605,6 +659,15 @@
       "title": "身心靈健康～走上療癒、整合與成長之路",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/601zhu",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "satir_org-627bei",
+      "title": "維吉尼亞.薩提爾經典著作一《新家庭如何塑造人》 part2：四天實體演練課程",
+      "source": "satir_org",
+      "url": "https://www.satir.org.tw/schedule/627bei",
       "status": "ok",
       "http": 200,
       "note": ""
