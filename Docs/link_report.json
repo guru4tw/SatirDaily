@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-30",
-  "total": 80,
-  "ok": 80,
+  "checked_at": "2026-12-31",
+  "total": 108,
+  "ok": 108,
   "broken": 0,
   "skipped": 0,
   "broken_list": [],
@@ -448,10 +448,37 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1138",
+      "title": "薩提爾教練模式工作坊（春季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1138",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1147",
+      "title": "家庭溯源與自我追尋－家庭重塑工作坊（春季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1147",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-609bei",
       "title": "看見裂縫中的光--薩提爾模式自我療癒工作坊（台北初階）",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/609bei",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1186",
+      "title": "【線上直播課程】冰山聊心・療心系列",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1186",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -493,6 +520,24 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1141",
+      "title": "與你更親近－親密關係工作坊（春季班）（個別報名區）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1141",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1192",
+      "title": "與你更親近－親密關係工作坊（春季班）（伴侶報名區）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1192",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-618bei",
       "title": "成長之旅二：【探源與療癒】探索生命經驗的影響，走過自我療癒的旅程",
       "source": "satir_org",
@@ -511,10 +556,28 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1145",
+      "title": "和諧人生－薩提爾陪你走過中年之旅三部曲",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1145",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-614zhong",
       "title": "「愛與自由」系列2：成為更完整的自己~自我成長進階工作坊",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/614zhong",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1146",
+      "title": "從自我覺察到發揮影響力工作坊（春季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1146",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -601,10 +664,37 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1173",
+      "title": "薩提爾模式教師自我關愛工作坊（新竹場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1173",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-598nan-tui",
       "title": "【SEL教室 - 系列2】見樹又見林－以薩提爾模式看待學生的輔導議題",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/598nan-tui",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1174",
+      "title": "薩提爾模式教師自我關愛工作坊（新北場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1174",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1175",
+      "title": "薩提爾模式教師自我關愛工作坊（桃園場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1175",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -619,10 +709,37 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1176",
+      "title": "薩提爾模式教師自我關愛工作坊（台中場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1176",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-615zhong",
       "title": "薩提爾成長模式共學成長團體",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/615zhong",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1177",
+      "title": "薩提爾模式教師自我關愛工作坊（高雄場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1177",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1152",
+      "title": "薩提爾教練模式工作坊（夏季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1152",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -637,10 +754,37 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1178",
+      "title": "薩提爾模式教師自我關愛工作坊（台北場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1178",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1179",
+      "title": "薩提爾模式教師自我關愛工作坊（花蓮場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1179",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-612hua",
       "title": "看見裂縫中的光--薩提爾模式自我療癒工作坊（花蓮進階）",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/612hua",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1196",
+      "title": "薩提爾模式教師自我關愛工作坊（台南場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1196",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -664,6 +808,42 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1180",
+      "title": "薩提爾模式教師自我關愛工作坊（台中場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1180",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1153",
+      "title": "悠遊生命花園－運用薩提爾模式澆灌滋養自我內在，擁有豐盛的自己，享受愛與自由",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1153",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1197",
+      "title": "與你更親近－親密關係工作坊（秋季班）（伴侶報名區）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1197",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1181",
+      "title": "薩提爾模式教師自我關愛工作坊（南投場）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1181",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-627bei",
       "title": "維吉尼亞.薩提爾經典著作一《新家庭如何塑造人》 part2：四天實體演練課程",
       "source": "satir_org",
@@ -682,10 +862,55 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1190",
+      "title": "【線上直播課程】 從生存到自在～解密應對姿態，走向內在一致",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1190",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-608zhong",
       "title": "薩提爾學習沙龍 - 內在冰山的運用",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/608zhong",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1157",
+      "title": "接觸生命力，重整新生命：原生家庭的探索與選擇",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1157",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1158",
+      "title": "與你更親近－親密關係工作坊（秋季班）（個別報名區）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1158",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1159",
+      "title": "從自我覺察到發揮影響力工作坊（秋季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1159",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1161",
+      "title": "家庭溯源與自我追尋－家庭重塑工作坊（秋季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1161",
       "status": "ok",
       "http": 200,
       "note": ""
@@ -700,10 +925,37 @@
       "note": ""
     },
     {
+      "id": "shiuhli-1201",
+      "title": "從管理到領導～Coaching如何提升管理效能",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1201",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
       "id": "satir_org-594zhu",
       "title": "陪伴的力量～培養有終身學習力的兒女",
       "source": "satir_org",
       "url": "https://www.satir.org.tw/schedule/594zhu",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1162",
+      "title": "薩提爾教練模式工作坊（冬季班）",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1162",
+      "status": "ok",
+      "http": 200,
+      "note": ""
+    },
+    {
+      "id": "shiuhli-1202",
+      "title": "成為教練，也成為更好的自己－當教練不能不知道的幾件事",
+      "source": "shiuhli",
+      "url": "https://www.shiuhli.org.tw/course/TP/1202",
       "status": "ok",
       "http": 200,
       "note": ""
